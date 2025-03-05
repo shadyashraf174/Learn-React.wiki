@@ -7,6 +7,7 @@ This document provides a summary of the introductory section of the React and Re
 2. [[React Translation App: Understanding the Basics]]
 3. [[Understanding React: Key Concepts and Application Startup]]
 4. [[Setting Up a New React Project on Your Computer]]
+
 5. [[Building a Basic React Application]]
 6. [[Understanding JSX in React]]
 7. [[Dynamic Content in JSX]]
@@ -17,6 +18,7 @@ This document provides a summary of the introductory section of the React and Re
 12. [[Converting HTML Attributes to JSX Props: Five Key Rules]]
 13. [[Organizing React Projects with Multiple Files]]
 14. [[Understanding Module Systems in React: Imports and Exports]]
+
 15. [[Building a Reusable Component-Based App in React]]
 16. [[Setting Up a React Project with Reusable Components]]
 17. [[Understanding React Props for Parent-Child Communication]]
