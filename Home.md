@@ -30,4 +30,5 @@ This document provides a summary of the introductory section of the React and Re
 25. [[Passing Images as Props in React]]
 26. [[Adding and Using CSS Libraries in React (Bulma Example)]]
 27. [[Installing and Using Bulma CSS Library in React]]
-28. [[Finalizing the React App with Bulma Styling]] -->
+28. [[Styling Profile Cards with Bulma in React]]
+29. [[Finalizing the React App with Bulma Styling]] -->
